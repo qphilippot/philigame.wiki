@@ -1,13 +1,12 @@
 First we have to save our image in **AssetManager**
 
-```
-#!javascript
+`#!javascript
 // src/app/assets.loader.js
 module.exports = (GameDong) => {
     const AssetManager = GameDong.AssetManager;
     AssetManager.store('tile', require('@assets/tiles/tile.png'));
-};
-```
+};`
+
 And place yout tile.png file into */assets/tiles* repository.
 
 ```
